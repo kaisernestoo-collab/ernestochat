@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Daftar — ERNESTO CHAT</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="auth">
+    <section class="auth-brand">
+      <div class="brandline"><img src="/assets/logo.svg" alt="" width="32" height="32"><span>ERNESTO CHAT</span></div>
+      <div>
+        <h1>Buat akun, dapatkan UID Anda.</h1>
+        <p>UID dibuat otomatis saat Anda mendaftar dan tidak bisa diubah. Teman Anda cukup memasukkan UID itu untuk mulai mengobrol.</p>
+      </div>
+      <small>&copy; ERNESTO CHAT</small>
+    </section>
+    <main class="auth-panel">
+      <div class="auth-card">
+        <div class="brandline"><img src="/assets/logo.svg" alt="" width="32" height="32"><span>ERNESTO CHAT</span></div>
+        <h2>Daftar</h2>
+        <p class="sub">Gratis dan hanya butuh satu menit.</p>
+        <div id="alert" class="alert alert-error" role="alert" hidden></div>
+        <form id="register-form" novalidate>
+          <label class="field"><span>Nama tampilan</span>
+            <input class="input" type="text" name="display_name" maxlength="50" autocomplete="name" required autofocus placeholder="Nama yang dilihat teman Anda">
+          </label>
+          <label class="field"><span>Username</span>
+            <input class="input" type="text" name="username" maxlength="20" autocomplete="username" autocapitalize="none" required placeholder="huruf, angka, underscore">
+            <div class="hint">3-20 karakter, diawali huruf.</div>
+          </label>
+          <label class="field"><span>Email</span>
+            <input class="input" type="email" name="email" maxlength="190" autocomplete="email" required placeholder="nama@email.com">
+          </label>
+          <label class="field"><span>Password</span>
+            <input class="input" type="password" name="password" maxlength="72" autocomplete="new-password" required placeholder="Minimal 8 karakter">
+          </label>
+          <label class="field"><span>Konfirmasi password</span>
+            <input class="input" type="password" name="confirm_password" maxlength="72" autocomplete="new-password" required placeholder="Ulangi password">
+          </label>
+          <button class="btn btn-dark btn-block" type="submit"><span class="label">Buat akun</span></button>
+        </form>
+        <p class="switch">Sudah punya akun? <a href="/login">Masuk</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

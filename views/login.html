@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Masuk — ERNESTO CHAT</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="auth">
+    <section class="auth-brand">
+      <div class="brandline"><img src="/assets/logo.svg" alt="" width="32" height="32"><span>ERNESTO CHAT</span></div>
+      <div>
+        <h1>Ngobrol langsung lewat UID.</h1>
+        <p>Setiap akun punya UID unik. Bagikan UID Anda, dan mulai percakapan pribadi yang tersimpan aman di akun Anda.</p>
+      </div>
+      <small>&copy; ERNESTO CHAT</small>
+    </section>
+    <main class="auth-panel">
+      <div class="auth-card">
+        <div class="brandline"><img src="/assets/logo.svg" alt="" width="32" height="32"><span>ERNESTO CHAT</span></div>
+        <h2>Masuk</h2>
+        <p class="sub">Selamat datang kembali. Masuk untuk melanjutkan percakapan.</p>
+        <div id="alert" class="alert alert-error" role="alert" hidden></div>
+        <form id="login-form" novalidate>
+          <label class="field"><span>Email</span>
+            <input class="input" type="email" name="email" autocomplete="email" required autofocus placeholder="nama@email.com">
+          </label>
+          <label class="field"><span>Password</span>
+            <input class="input" type="password" name="password" autocomplete="current-password" required placeholder="Password Anda">
+          </label>
+          <button class="btn btn-dark btn-block" type="submit"><span class="label">Masuk</span></button>
+        </form>
+        <p class="switch">Belum punya akun? <a href="/register">Daftar</a></p>
+      </div>
+    </main>
+  </div>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ERNESTO CHAT</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="boot" class="boot">
+    <div class="spinner"></div>
+    <div id="boot-text">Memuat ERNESTO CHAT…</div>
+  </div>
+
+  <div id="app" class="app" hidden>
+    <aside class="sidebar" aria-label="Daftar percakapan">
+      <div class="sb-head">
+        <img src="/assets/logo.svg" alt="" width="30" height="30">
+        <span class="brand">ERNESTO CHAT</span>
+      </div>
+      <div class="sb-actions">
+        <button id="btn-new" class="btn btn-primary btn-block" type="button">+ Mulai Chat</button>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" data-tab="chats" type="button">Chat <span id="unread-total" class="badge" hidden></span></button>
+        <button class="tab" role="tab" data-tab="contacts" type="button">Kontak</button>
+      </div>
+      <div class="sb-search"><input id="sb-filter" class="input" type="search" placeholder="Cari nama, username, atau UID" aria-label="Cari"></div>
+      <div id="sb-list" class="sb-list"></div>
+      <div class="sb-foot">
+        <button id="btn-profile" class="me-card" type="button" aria-label="Profil saya"></button>
+        <button id="btn-settings" class="icon-btn" type="button" title="Pengaturan" aria-label="Pengaturan"></button>
+        <button id="btn-logout" class="icon-btn" type="button" title="Keluar" aria-label="Keluar"></button>
+      </div>
+    </aside>
+    <main id="main" class="main"></main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
